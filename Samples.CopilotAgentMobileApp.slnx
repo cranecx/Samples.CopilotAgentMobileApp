@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/CopilotAgent.TokenService/CopilotAgent.TokenService.csproj" />
+    <Project Path="src/CopilotAgent.MobileApp/CopilotAgent.MobileApp.csproj">
+      <Deploy Solution="Debug|*" />
+    </Project>
+  </Folder>
+</Solution>
